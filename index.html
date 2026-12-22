@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubh Gupta — AI Automation Engineer</title>
+<meta name="description" content="Shubh Gupta. Final-year B.Tech Artificial Intelligence student at BIT Mesra, Jaipur, and AI Automation Engineer at Growleads. Python, Flask, React and LLM automation.">
+<meta property="og:title" content="Shubh Gupta — AI Automation Engineer">
+<meta property="og:description" content="Final-year B.Tech AI student at BIT Mesra, Jaipur. AI Automation Engineer at Growleads.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141517'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' fill='%23faf8f4' text-anchor='middle'%3ESG%3C/text%3E%3C/svg%3E">
+<style>
+  /* ---------------------------------------------------------------
+     Colours and type. Change the values here and the whole page follows.
+     --------------------------------------------------------------- */
+  :root {
+    --paper:  #faf8f4;   /* page background */
+    --ink:    #141517;   /* main text */
+    --muted:  #64676e;   /* secondary text */
+    --rule:   #e3ded4;   /* hairlines */
+    --accent: #9a4a2b;   /* links and small marks */
+    --max:    720px;
+
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper:  #111214;
+      --ink:    #f1efe9;
+      --muted:  #9aa0a8;
+      --rule:   #2a2c30;
+      --accent: #e08b63;
+    }
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: clamp(40px, 9vw, 88px) clamp(20px, 6vw, 40px) clamp(48px, 8vw, 80px);
+  }
+
+  /* ---------- header ---------- */
+  .kicker {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 18px;
+  }
+  .kicker span { color: var(--accent); }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(2.3rem, 7.5vw, 3.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    margin: 0 0 20px;
+  }
+
+  .lede {
+    font-size: 1.06rem;
+    line-height: 1.6;
+    max-width: 46ch;
+    margin: 0 0 26px;
+  }
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    font-size: 0.93rem;
+    margin: 0;
+  }
+
+  a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 4px;
+    transition: color 120ms ease;
+  }
+  a:hover { color: var(--accent); }
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* ---------- sections ---------- */
+  section {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+    border-top: 1px solid var(--rule);
+    padding-top: 22px;
+    margin-top: 38px;
+  }
+  @media (min-width: 640px) {
+    section {
+      grid-template-columns: 132px 1fr;
+      gap: 28px;
+      padding-top: 26px;
+      margin-top: 44px;
+    }
+  }
+
+  .label {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding-top: 4px;
+  }
+
+  .body > :first-child { margin-top: 0; }
+  .body > :last-child { margin-bottom: 0; }
+  .body p { margin: 0 0 14px; }
+
+  /* ---------- entries ---------- */
+  .entry { margin-bottom: 26px; }
+  .entry:last-child { margin-bottom: 0; }
+
+  .entry h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 1.22rem;
+    line-height: 1.3;
+    letter-spacing: -0.005em;
+    margin: 0 0 3px;
+  }
+
+  .meta {
+    font-size: 0.86rem;
+    color: var(--muted);
+    margin: 0 0 10px;
+  }
+
+  .entry p { margin: 0 0 10px; }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  ul li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 7px;
+  }
+  ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.68em;
+    width: 7px;
+    height: 1px;
+    background: var(--accent);
+  }
+
+  .tech {
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    color: var(--muted);
+    letter-spacing: 0.01em;
+    margin: 8px 0 0;
+  }
+
+  /* ---------- footer ---------- */
+  footer {
+    border-top: 1px solid var(--rule);
+    margin-top: 52px;
+    padding-top: 22px;
+    font-size: 0.86rem;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    justify-content: space-between;
+  }
+  footer a { color: var(--muted); }
+  footer a:hover { color: var(--accent); }
+
+  @media (prefers-reduced-motion: reduce) {
+    a { transition: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <p class="kicker">Jaipur, India <span>·</span> AI automation</p>
+    <h1>Shubh Gupta</h1>
+    <p class="lede">I build backend services, API tools and automation. Mostly Python and JavaScript, with LLMs where they actually help.</p>
+    <p class="contact">
+      <a href="mailto:shubhgupta0508@gmail.com">shubhgupta0508@gmail.com</a>
+      <a href="https://www.linkedin.com/in/shubh-gupta-ai" rel="me">LinkedIn</a>
+    </p>
+  </header>
+
+  <!-- ================= ABOUT ================= -->
+  <section>
+    <p class="label">About</p>
+    <div class="body">
+      <p>I'm in my final year of a B.Tech in Artificial Intelligence at BIT Mesra, Jaipur, and I work as an AI Automation Engineer at Growleads.</p>
+      <p>Most of my work is backend: Flask and FastAPI services, React dashboards, and pipelines that connect third-party and LLM APIs. I write tests as I build, and I'd rather a problem show up on a dashboard than in someone's inbox.</p>
+    </div>
+  </section>
+
+  <!-- ================= WORK ================= -->
+  <section>
+    <p class="label">Work</p>
+    <div class="body">
+
+      <div class="entry">
+        <h2>AI Automation Engineer, Growleads</h2>
+        <p class="meta">Remote · Aug 2026 to present</p>
+        <ul>
+          <li>Build AI automation tools in Python and Node.js using LLMs and RAG, including Kora, an assistant that drafts LinkedIn replies in the team's own voice.</li>
+          <li>Connect third-party APIs (Google Sheets, HeyReach, Groq, OpenRouter) and build data pipelines that remove duplicates, validate input and handle errors.</li>
+          <li>Automate lead research, pulling details from online profiles and company websites into Google Sheets with REST APIs, Playwright and Puppeteer.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <h2>AI Automation Intern, E-Connect Solutions</h2>
+        <p class="meta">Jaipur · May 2026 to Aug 2026</p>
+        <ul>
+          <li>Built a Flask service that analyses tickets and estimates effort, packaged it with Docker and exposed it over REST APIs.</li>
+          <li>Processed 60,000+ application logs in batches, checking for duplicates, validating against JSON schemas and re-running failed records.</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section>
+    <p class="label">Projects</p>
+    <div class="body">
+
+      <div class="entry">
+        <h2>API Sentinel</h2>
+        <p class="meta">API monitoring and contract testing</p>
+        <p>A full-stack monitoring tool: scheduled health checks, a React dashboard showing live status, uptime and change history, and an OpenAPI contract tester that flags breaking changes between releases.</p>
+        <p class="tech">Python · Flask · React · SQLite · OpenAPI</p>
+      </div>
+
+      <div class="entry">
+        <h2>Kora</h2>
+        <p class="meta">RAG-based LinkedIn reply assistant</p>
+        <p>Drafts replies in a team's own voice. Reply classification reached 93% on a blind test set, and a 29-case regression suite runs after every release to keep output quality from slipping.</p>
+        <p class="tech">Python · ChromaDB · RAG · LLMs</p>
+      </div>
+
+      <div class="entry">
+        <h2>Content Studio</h2>
+        <p class="meta">LinkedIn post pipeline</p>
+        <p>An agentic pipeline that takes a topic and produces a finished LinkedIn post. Built and used at Growleads.</p>
+        <p class="tech">LLM agents</p>
+      </div>
+
+      <div class="entry">
+        <h2>AI-Proctor</h2>
+        <p class="meta">Computer-vision proctoring</p>
+        <p>An exam proctoring tool built on YOLOv8: a computer-vision model watching a camera feed during a test.</p>
+        <p class="tech">Python · YOLOv8</p>
+      </div>
+
+      <div class="entry">
+        <h2>Phone Finder</h2>
+        <p class="meta">Lead contact automation</p>
+        <p>A Chrome extension with a Python backend that finds business contact details on profiles and company websites, de-duplicates them and exports clean CSV and HTML reports.</p>
+        <p class="tech">JavaScript · Python · Chrome Extension APIs</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section>
+    <p class="label">Education</p>
+    <div class="body">
+      <div class="entry">
+        <h2>Birla Institute of Technology, Mesra</h2>
+        <p class="meta">Jaipur campus · 2023 to 2027</p>
+        <p>B.Tech in Artificial Intelligence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <span>Shubh Gupta · 2026</span>
+    <span>
+      <a href="mailto:shubhgupta0508@gmail.com">Email</a> &nbsp;·&nbsp;
+      <a href="https://www.linkedin.com/in/shubh-gupta-ai" rel="me">LinkedIn</a>
+    </span>
+  </footer>
+
+</div>
+</body>
+</html>
